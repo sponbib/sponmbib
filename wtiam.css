@@ -1,0 +1,100 @@
+body{
+    background-color: black;
+    font-family: monospace;
+}
+
+.heder{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.witam{
+    font-family: monospace; font-size: 60px;
+    animation: kolo 3s infinite ease-in-out, sirot 1.5s infinite ease-in-out;
+}
+
+.futer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    position: fixed;
+    bottom: 0;
+    background-color: black;
+}
+
+.kreha{
+    height: 2px;
+    width:100%;
+    margin: 10px;
+    background-color: gray;
+}
+
+.lewo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    height: auto;
+    margin: 10px;
+    float: left;
+}
+
+.hajl{
+    font-size: 50px;
+    animation: kolo 2.7s infinite ease-in-out, size 1.7s infinite ease-in-out;
+    height: fit-content;
+    width: fit-content;
+}
+
+.prawo{
+    font-size: 40px;
+    height: 1000px;
+    width: 600px;
+    border: gray, solid;
+    float: right;
+    animation: kolo 2s infinite ease-in-out;    
+
+}
+
+
+@keyframes kolo{
+    0%{color: red;}
+    10%{color: greenyellow;}
+    20%{color: blue;}
+    30%{color: yellow;}
+    40%{color: purple;}
+    50%{color: red;}
+    60%{color: greenyellow;}
+    70%{color: blue;}
+    80%{color: yellow;}
+    90%{color: purple;}
+    100%{color: red;}
+}
+
+@keyframes sirot{
+    0%{transform: scale(80%) rotate(0deg);}
+    25%{transform: scale(120%) rotate(20deg);}
+    50%{transform: scale(80%) ;}
+    75%{transform: scale(120%) rotate(-20deg);}
+    100%{transform: scale(80%) rotate(0deg);}
+}
+
+@keyframes size{
+    0%{transform: scale(80%);}
+    25%{transform: scale(120%);}
+    50%{transform: scale(80%);}
+    75%{transform: scale(120%);}
+    100%{transform: scale(80%);}
+}
+
+@keyframes rot{
+    0%{transform: rotate(-20deg);}
+    50%{transform: rotate(20deg);}
+    100%{transform: rotate(-20deg);}
+}
